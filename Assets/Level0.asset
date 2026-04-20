@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ebfefa03f1d6dd43a69ae5815b02cf7, type: 3}
+  m_Name: Level0
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  nodes:
+  - id: 7a8c8d93-96cf-49e2-8ff4-5d764cdb2ffb
+    name: Upperhousen
+    type: 0
+    editorPosition: {x: 1000.00024, y: -249.99991}
+    eingangIds:
+    - 4604b166-e78b-4de3-9fd7-9c67c0c7a957
+    ausgangIds:
+    - 4180fd2b-3434-4e97-969c-b2ff9ac0af6c
+  - id: 1c3fd57d-7919-41bb-b70c-3e3b6d81d926
+    name: Theremouth
+    type: 0
+    editorPosition: {x: 1749.9989, y: 499.99872}
+    eingangIds:
+    - 11a32b92-ed44-4969-b43a-014671eef25d
+    ausgangIds:
+    - 92ee91e7-83ee-4082-ab61-6684b54552f2
+  - id: 11a32b92-ed44-4969-b43a-014671eef25d
+    name: G7
+    type: 2
+    editorPosition: {x: 2000.001, y: 499.99872}
+    eingangIds:
+    - 3e003fa8-e3ad-4378-84d3-0b8e42804b50
+    ausgangIds:
+    - 1c3fd57d-7919-41bb-b70c-3e3b6d81d926
+  - id: 091e5a2d-36c3-49c0-b89a-20154c9050b5
+    name: W2
+    type: 1
+    editorPosition: {x: 1000.00024, y: -0.0005493164}
+    eingangIds:
+    - 482c592a-4bc2-4479-b34b-57f5e9a02ede
+    ausgangIds:
+    - 979929ca-1016-4709-ac6f-98455d6f73da
+    - 91fbda7f-971a-4188-9534-7375e3a907e3
+  - id: c1d043c7-c8da-4e34-a585-269493c4412c
+    name: W3
+    type: 1
+    editorPosition: {x: 1500.0004, y: -0.0005493164}
+    eingangIds:
+    - bcb68fd7-5fb7-4fa2-bbce-5b4a2b05aca8
+    ausgangIds:
+    - 4604b166-e78b-4de3-9fd7-9c67c0c7a957
+    - 979929ca-1016-4709-ac6f-98455d6f73da
+  - id: 30c13f91-9225-4024-8964-6d37d25d1fc3
+    name: G13
+    type: 2
+    editorPosition: {x: 250.0003, y: -0.0005493164}
+    eingangIds:
+    - 8878c6f9-4ca8-45af-bcb0-a5f22ee66fad
+    - 5cc8d38c-0216-4ab7-9ad0-a41433901fb1
+    ausgangIds: []
+  - id: bcb68fd7-5fb7-4fa2-bbce-5b4a2b05aca8
+    name: G4
+    type: 2
+    editorPosition: {x: 1749.9989, y: -0.0005493164}
+    eingangIds: []
+    ausgangIds:
+    - c1d043c7-c8da-4e34-a585-269493c4412c
+    - 12083336-ff16-4fbc-a23d-bd20337f26c8
+  - id: 4dcce3bb-b058-430b-8286-2539e088ab37
+    name: G5
+    type: 2
+    editorPosition: {x: 2250.001, y: -0.0005493164}
+    eingangIds:
+    - 12083336-ff16-4fbc-a23d-bd20337f26c8
+    ausgangIds:
+    - 3e003fa8-e3ad-4378-84d3-0b8e42804b50
+  - id: 482c592a-4bc2-4479-b34b-57f5e9a02ede
+    name: G10
+    type: 2
+    editorPosition: {x: 749.9989, y: -0.0005493164}
+    eingangIds: []
+    ausgangIds:
+    - 091e5a2d-36c3-49c0-b89a-20154c9050b5
+    - 5cc8d38c-0216-4ab7-9ad0-a41433901fb1
+  - id: 4180fd2b-3434-4e97-969c-b2ff9ac0af6c
+    name: G2
+    type: 2
+    editorPosition: {x: 749.9989, y: -249.99991}
+    eingangIds:
+    - 39ea7c99-8850-4146-a5d9-8d1382e16dec
+    - 7a8c8d93-96cf-49e2-8ff4-5d764cdb2ffb
+    ausgangIds: []
+  - id: 39ea7c99-8850-4146-a5d9-8d1382e16dec
+    name: G12
+    type: 2
+    editorPosition: {x: 500.00018, y: -249.99991}
+    eingangIds:
+    - 66065a85-6f69-47c8-9cbb-ce10760a0b4f
+    ausgangIds:
+    - 4180fd2b-3434-4e97-969c-b2ff9ac0af6c
+  - id: 979929ca-1016-4709-ac6f-98455d6f73da
+    name: G11
+    type: 2
+    editorPosition: {x: 1249.9999, y: -0.0005493164}
+    eingangIds:
+    - 091e5a2d-36c3-49c0-b89a-20154c9050b5
+    - c1d043c7-c8da-4e34-a585-269493c4412c
+    ausgangIds: []
+  - id: 92ee91e7-83ee-4082-ab61-6684b54552f2
+    name: G9
+    type: 2
+    editorPosition: {x: 1500.0004, y: 249.99939}
+    eingangIds:
+    - 1c3fd57d-7919-41bb-b70c-3e3b6d81d926
+    ausgangIds:
+    - 91fbda7f-971a-4188-9534-7375e3a907e3
+  - id: 3e003fa8-e3ad-4378-84d3-0b8e42804b50
+    name: G6
+    type: 2
+    editorPosition: {x: 2250.001, y: 499.99872}
+    eingangIds:
+    - 4dcce3bb-b058-430b-8286-2539e088ab37
+    ausgangIds:
+    - 11a32b92-ed44-4969-b43a-014671eef25d
+  - id: 8878c6f9-4ca8-45af-bcb0-a5f22ee66fad
+    name: W1
+    type: 1
+    editorPosition: {x: 0.00061035156, y: -0.0005493164}
+    eingangIds:
+    - ec0dd8bb-a06a-4894-846a-006d49da76f5
+    ausgangIds:
+    - 66065a85-6f69-47c8-9cbb-ce10760a0b4f
+    - 30c13f91-9225-4024-8964-6d37d25d1fc3
+  - id: 5cc8d38c-0216-4ab7-9ad0-a41433901fb1
+    name: G14
+    type: 2
+    editorPosition: {x: 500.00018, y: -0.0005493164}
+    eingangIds:
+    - 482c592a-4bc2-4479-b34b-57f5e9a02ede
+    ausgangIds:
+    - 30c13f91-9225-4024-8964-6d37d25d1fc3
+  - id: 66065a85-6f69-47c8-9cbb-ce10760a0b4f
+    name: G1
+    type: 2
+    editorPosition: {x: 250.0003, y: -249.99991}
+    eingangIds:
+    - 8878c6f9-4ca8-45af-bcb0-a5f22ee66fad
+    ausgangIds:
+    - 39ea7c99-8850-4146-a5d9-8d1382e16dec
+  - id: 91fbda7f-971a-4188-9534-7375e3a907e3
+    name: G8
+    type: 2
+    editorPosition: {x: 1249.9999, y: 249.99939}
+    eingangIds:
+    - 091e5a2d-36c3-49c0-b89a-20154c9050b5
+    - 92ee91e7-83ee-4082-ab61-6684b54552f2
+    ausgangIds: []
+  - id: ec0dd8bb-a06a-4894-846a-006d49da76f5
+    name: Duiscastle
+    type: 0
+    editorPosition: {x: -249.99985, y: -0.0005493164}
+    eingangIds: []
+    ausgangIds:
+    - 8878c6f9-4ca8-45af-bcb0-a5f22ee66fad
+  - id: 4604b166-e78b-4de3-9fd7-9c67c0c7a957
+    name: G3
+    type: 2
+    editorPosition: {x: 1249.9999, y: -249.99991}
+    eingangIds:
+    - c1d043c7-c8da-4e34-a585-269493c4412c
+    ausgangIds:
+    - 7a8c8d93-96cf-49e2-8ff4-5d764cdb2ffb
+  - id: 12083336-ff16-4fbc-a23d-bd20337f26c8
+    name: Eat
+    type: 0
+    editorPosition: {x: 2000.001, y: -0.0005493164}
+    eingangIds:
+    - bcb68fd7-5fb7-4fa2-bbce-5b4a2b05aca8
+    ausgangIds:
+    - 4dcce3bb-b058-430b-8286-2539e088ab37

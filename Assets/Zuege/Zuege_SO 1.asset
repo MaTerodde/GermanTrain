@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ece99cd3762fb4d458a7f3b9517fc047, type: 3}
+  m_Name: Zuege_SO 1
+  m_EditorClassIdentifier: "Assembly-CSharp::Z\xFCge_SO"
+  zuege:
+  - sekundenNachLetztemZug: 0
+    startNodeNamen: Duiscastle
+    naechsterNodeNamen: W1
+    zielNodeNamen: G10
+    zeitProAbschnitt: 1
+    name: S1
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 10
+    startNodeNamen: Krefield
+    naechsterNodeNamen: G4
+    zielNodeNamen: Gelsenchurchen
+    zeitProAbschnitt: 1
+    name: S2
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 10
+    startNodeNamen: Eat
+    naechsterNodeNamen: G6
+    zielNodeNamen: Gelsenchurchen
+    zeitProAbschnitt: 1
+    name: S3
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}

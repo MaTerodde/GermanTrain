@@ -1,0 +1,225 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ebfefa03f1d6dd43a69ae5815b02cf7, type: 3}
+  m_Name: Leveltest
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  nodes:
+  - id: 013a73f9-0414-41a2-a16f-454d5012f992
+    name: G13
+    type: 2
+    editorPosition: {x: 2000, y: 500}
+    eingangId: 
+    ausgangIds: []
+  - id: 237bc651-02c3-4d55-a94d-b93f2ab63b2d
+    name: G6
+    type: 2
+    editorPosition: {x: 1750, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: 262dc97a-acb7-401c-be2a-771f749d2904
+    name: W1
+    type: 1
+    editorPosition: {x: 0, y: -0}
+    eingangId: 576340d6-8378-42b9-aa04-14ac2039339d
+    ausgangIds:
+    - 66df50e9-662b-44de-838d-c2a589622495
+    - 99f02929-6a7c-41d6-a328-180906577785
+  - id: 7d429d6b-30da-4b5a-8697-06900913dccc
+    name: G9
+    type: 2
+    editorPosition: {x: 500, y: -250}
+    eingangId: 
+    ausgangIds: []
+  - id: f4c059f4-bd8c-4ef1-8279-9c0b8c6a4b30
+    name: G7
+    type: 2
+    editorPosition: {x: 1250, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 66df50e9-662b-44de-838d-c2a589622495
+    name: G10
+    type: 2
+    editorPosition: {x: 250, y: -250}
+    eingangId: 262dc97a-acb7-401c-be2a-771f749d2904
+    ausgangIds: []
+  - id: c37da29b-f19a-48c2-a205-0f8ca094e015
+    name: Eat
+    type: 0
+    editorPosition: {x: 2000, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: a183fa73-1b73-47f6-8f07-ac61c83d5c64
+    name: Upperhousen
+    type: 0
+    editorPosition: {x: 1000, y: -250}
+    eingangId: 
+    ausgangIds: []
+  - id: 1ee4a4d4-1fe5-4ad3-be3b-c1f6cded8a5b
+    name: G11
+    type: 2
+    editorPosition: {x: 1250, y: -250}
+    eingangId: 
+    ausgangIds: []
+  - id: 5d5ed5b7-46bd-40be-8868-97c41326c485
+    name: G3
+    type: 2
+    editorPosition: {x: 500, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: ea98d71d-cbcf-41c5-974c-08afc11832e0
+    name: "D\xFCsselvillage"
+    type: 0
+    editorPosition: {x: -250, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 576340d6-8378-42b9-aa04-14ac2039339d
+    name: Duiscastle
+    type: 0
+    editorPosition: {x: -250, y: -0}
+    eingangId: 
+    ausgangIds:
+    - 262dc97a-acb7-401c-be2a-771f749d2904
+  - id: 7f705f6c-ab52-4f5c-a210-feb37639b228
+    name: G4
+    type: 2
+    editorPosition: {x: -500, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 1841a87b-e3e7-4b7e-b218-bb03c3628644
+    name: W6
+    type: 1
+    editorPosition: {x: 500, y: -0}
+    eingangId: 263c61ec-917d-48ae-bd4b-fefdf13c3d9e
+    ausgangIds:
+    - 99f02929-6a7c-41d6-a328-180906577785
+    - a2277efc-f2b8-4ee2-b285-9d314aaed468
+  - id: dbf60dbd-6252-4794-bd3e-3371f29d6ee6
+    name: W7
+    type: 1
+    editorPosition: {x: 2250, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: e394b057-eab3-41d0-b7b7-697c6699f76f
+    name: G18
+    type: 2
+    editorPosition: {x: 500, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: f5fcffca-d535-4b94-bbcb-c3c9b62dd2d6
+    name: W2
+    type: 1
+    editorPosition: {x: 1000, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: 6aedcb37-8ec2-4cc9-87cb-92f5947b3222
+    name: W3
+    type: 1
+    editorPosition: {x: 1500, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: 15ff7afc-90a1-4260-9b21-5e400611cccd
+    name: W5
+    type: 1
+    editorPosition: {x: 0, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 55d410de-1aab-4b14-8cde-fdb1fde45591
+    name: W4
+    type: 1
+    editorPosition: {x: 1250, y: 250}
+    eingangId: 
+    ausgangIds: []
+  - id: 2c452123-b11f-4c82-b54a-2c16311c5969
+    name: Gelsenchurchen
+    type: 0
+    editorPosition: {x: 2500, y: 0}
+    eingangId: 
+    ausgangIds: []
+  - id: a2277efc-f2b8-4ee2-b285-9d314aaed468
+    name: G16
+    type: 2
+    editorPosition: {x: 250, y: 250}
+    eingangId: 1841a87b-e3e7-4b7e-b218-bb03c3628644
+    ausgangIds: []
+  - id: 797f79ad-81b0-40a4-9a9a-1ea4d4f2ab5b
+    name: G5
+    type: 2
+    editorPosition: {x: 1250, y: -0}
+    eingangId: 
+    ausgangIds: []
+  - id: e9c42137-c9d8-4e1f-8910-d05ab709cf0e
+    name: Theremouth
+    type: 0
+    editorPosition: {x: 1750, y: 500}
+    eingangId: 
+    ausgangIds: []
+  - id: 99942ba0-77b6-4c17-bdea-bf82f7d1069b
+    name: G14
+    type: 2
+    editorPosition: {x: 1000, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 75b3d3cd-ce85-42bb-b672-6f88f86ab6b0
+    name: G8
+    type: 2
+    editorPosition: {x: 750, y: -250}
+    eingangId: 
+    ausgangIds: []
+  - id: edbff626-5e2a-4400-9564-fa4d9d1b4adc
+    name: G2
+    type: 2
+    editorPosition: {x: 1500, y: 250}
+    eingangId: 
+    ausgangIds: []
+  - id: 084c1d63-08bf-4224-8916-f5b461a77d18
+    name: Krefield
+    type: 0
+    editorPosition: {x: -750, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 2d00ae1c-ebeb-44aa-943c-1ae0c5da38fa
+    name: G15
+    type: 2
+    editorPosition: {x: 0, y: 500}
+    eingangId: 
+    ausgangIds: []
+  - id: 8d2b77ed-a018-4cbb-9da7-e941ba0e17f4
+    name: G12
+    type: 2
+    editorPosition: {x: 2250, y: 500}
+    eingangId: 
+    ausgangIds: []
+  - id: 1daf5c13-5648-4143-bfc3-b5e98159fccb
+    name: Wuppervalley
+    type: 0
+    editorPosition: {x: 250, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 263c61ec-917d-48ae-bd4b-fefdf13c3d9e
+    name: G17
+    type: 2
+    editorPosition: {x: 750, y: -0}
+    eingangId: 
+    ausgangIds:
+    - 1841a87b-e3e7-4b7e-b218-bb03c3628644
+  - id: dd34bd50-47cd-428e-b4ae-2fa5d73e3618
+    name: Millhome
+    type: 0
+    editorPosition: {x: 750, y: 750}
+    eingangId: 
+    ausgangIds: []
+  - id: 99f02929-6a7c-41d6-a328-180906577785
+    name: G1
+    type: 2
+    editorPosition: {x: 250, y: -0}
+    eingangId: 1841a87b-e3e7-4b7e-b218-bb03c3628644
+    ausgangIds: []

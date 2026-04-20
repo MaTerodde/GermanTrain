@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ece99cd3762fb4d458a7f3b9517fc047, type: 3}
+  m_Name: Zuege_SO 2
+  m_EditorClassIdentifier: Assembly-CSharp::Zuege_SO
+  zuege:
+  - sekundenNachLetztemZug: 5
+    startNodeNamen: Duiscastle
+    naechsterNodeNamen: G6
+    zielNodeNamen: Eat
+    zeitProAbschnitt: 1
+    name: IC 2470
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 5
+    startNodeNamen: Duiscastle
+    naechsterNodeNamen: G6
+    zielNodeNamen: Rostick
+    zeitProAbschnitt: 1
+    name: ICE 2026
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 2
+    startNodeNamen: Upperhousen
+    naechsterNodeNamen: G74
+    zielNodeNamen: Augsfort
+    zeitProAbschnitt: 1
+    name: S 12
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 5
+    startNodeNamen: Wuppervalley
+    naechsterNodeNamen: G29
+    zielNodeNamen: Krefield
+    zeitProAbschnitt: 1
+    name: RRX 1
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 4
+    startNodeNamen: Wuppervalley
+    naechsterNodeNamen: G29
+    zielNodeNamen: Goods
+    zeitProAbschnitt: 1
+    name: RE 22
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 10
+    startNodeNamen: Hamcastle
+    naechsterNodeNamen: G68
+    zielNodeNamen: Duiscastle
+    zeitProAbschnitt: 1
+    name: ICE 274
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 7
+    startNodeNamen: Wolfscastle
+    naechsterNodeNamen: G115
+    zielNodeNamen: Karlsrest
+    zeitProAbschnitt: 1
+    name: S 4
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 7
+    startNodeNamen: Intestinestadt
+    naechsterNodeNamen: G117
+    zielNodeNamen: Osnabridg
+    zeitProAbschnitt: 1
+    name: RE 12
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}
+  - sekundenNachLetztemZug: 10
+    startNodeNamen: Wuppervalley
+    naechsterNodeNamen: G29
+    zielNodeNamen: Eat
+    zeitProAbschnitt: 1
+    name: Bernd
+    image: {fileID: 8249655746854282599, guid: 489bf3ac2dedebf4ebfac122917c1bc0, type: 3}

@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "Inputs",
+    "maps": [
+        {
+            "name": "AllActions",
+            "id": "6f90fc1b-3ab3-4f74-b13f-3d1d89dec8fa",
+            "actions": [
+                {
+                    "name": "Turn",
+                    "type": "Button",
+                    "id": "c3ff5755-c5cd-457f-9bac-16123ebb7617",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4246a58d-8881-4355-bdc0-ae26123353a7",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
